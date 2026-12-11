@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ReelRest</title>
-<meta name="claude:search" content="Landing page for ReelRest, a free Android app that counts the Reels and Shorts you watch and shows an animated brain that gets tired as you scroll. It explains how the counter, brain energy, calm-down screen, brain games and history work, with real app screenshots on a dark dusk-blue page. Also an app homepage, product site or digital wellbeing app page.">
+<meta name="claude:search" content="Landing page for ReelRest, a free Android app that counts the Reels and Shorts you watch and shows an animated brain that gets tired as you scroll. It explains how the counter, brain energy, calm-down screen, brain games and history work, and how to download and install the APK step by step, with real app screenshots on a dark dusk-blue page. Also an app homepage, product site or digital wellbeing app page.">
 <meta name="description" content="ReelRest counts the Reels and Shorts you watch, shows how tired your brain is getting, and helps you stop with a calm minute instead of an abrupt block.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
@@ -31,9 +31,9 @@ p{margin:0}
 .muted{color:var(--muted)}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.logo{margin-right:auto;display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
 .logo img{width:34px;height:34px}
-nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav ul a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
 nav ul a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Figtree,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
@@ -42,6 +42,21 @@ nav ul a:hover{color:var(--ink)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--dusk);outline-offset:3px}
 .soon{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:999px;border:1px dashed var(--line);color:var(--muted);font-weight:500}
 .hero{padding-top:clamp(40px,6vw,80px)}
+.fine{margin-top:12px;font-size:14px;color:var(--muted)}
+.navdl{min-height:40px;padding:0 18px;font-size:15px}
+.install{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.getcard{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.getcard .btn{width:100%}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;font-size:15px;margin:0}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;font-weight:600}
+.howto{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.howto li{counter-increment:s;position:relative;padding:18px 20px 18px 66px;background:var(--panel);border:1px solid var(--line);border-radius:20px}
+.howto li::before{content:counter(s);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:var(--onmint);font-weight:700;font-size:15px}
+.howto h3{font-size:18px;margin-bottom:4px}
+.howto p{color:var(--muted);font-size:16px}
+.howto b{color:var(--ink);font-weight:600}
+.tip{border-left:3px solid var(--dusk);padding:4px 0 4px 14px;color:var(--muted);font-size:15px}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:end}
 .hero .lead{font-size:clamp(18px,1.8vw,21px);color:var(--muted);max-width:34em}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
@@ -113,8 +128,8 @@ details p{margin-top:10px;color:var(--muted)}
 .cta .face img{width:100px}
 footer{padding-block:32px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
-@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.split,.split.rev{grid-template-columns:minmax(0,1fr)}.split.rev .phonecol{order:2}nav ul{display:none}}
-@media(max-width:600px){.phones{grid-template-columns:minmax(0,1fr);max-width:330px}.phones .side{display:none}.phones .mid{transform:none}.games,.cols{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.phone{border-radius:28px;padding:6px}.phone img{border-radius:23px}.cta .wrap{grid-template-columns:minmax(0,1fr)}.cta .face{order:-1;width:96px;height:96px}.cta .face img{width:80px}}
+@media(max-width:900px){.install{grid-template-columns:minmax(0,1fr)}.hero .top{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.split,.split.rev{grid-template-columns:minmax(0,1fr)}.split.rev .phonecol{order:2}nav ul{display:none}}
+@media(max-width:600px){.navdl{display:none}.howto li{padding-left:58px}.howto li::before{left:14px}.phones{grid-template-columns:minmax(0,1fr);max-width:330px}.phones .side{display:none}.phones .mid{transform:none}.games,.cols{grid-template-columns:minmax(0,1fr)}.duo{gap:12px}.phone{border-radius:28px;padding:6px}.phone img{border-radius:23px}.cta .wrap{grid-template-columns:minmax(0,1fr)}.cta .face{order:-1;width:96px;height:96px}.cta .face img{width:80px}}
 @media(prefers-reduced-motion:reduce){.pill{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -129,6 +144,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <li><a href="#privacy">Privacy</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
+    <a class="btn mint navdl" href="#download">Download</a>
   </div>
 </nav>
 
@@ -140,9 +156,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <div>
       <p class="lead">ReelRest counts every reel you swipe and shows a little brain that gets sleepier as you go. When you reach your daily budget, it invites you to take a calm minute instead of slamming the door.</p>
       <div class="ctas">
-        <span class="soon">Coming soon to Google Play</span>
-        <a class="btn quiet" href="#how">See how it works</a>
+        <a class="btn mint" href="https://github.com/NHHemanth/reelrest/releases/latest/download/ReelRest.apk">Download for Android</a>
+        <a class="btn quiet" href="#download">How to install</a>
       </div>
+      <p class="fine">Free · Version 1.0.0 · about 1 MB · Android 8.0 or newer. Coming to Google Play soon.</p>
     </div>
   </div>
   <div class="stage" aria-label="ReelRest screens">
@@ -254,6 +271,37 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </section>
 
+
+<section class="band" id="download" style="padding-top:0">
+  <div class="wrap install">
+    <div class="getcard">
+      <p class="kicker" style="margin:0">Download</p>
+      <h2>Get ReelRest for Android</h2>
+      <a class="btn mint" href="https://github.com/NHHemanth/reelrest/releases/latest/download/ReelRest.apk">Download ReelRest.apk</a>
+      <dl class="facts">
+        <dt>Version</dt><dd>1.0.0</dd>
+        <dt>Size</dt><dd>about 1 MB</dd>
+        <dt>Needs</dt><dd>Android 8.0 or newer</dd>
+        <dt>Price</dt><dd>Free, no ads</dd>
+      </dl>
+      <p class="tip">Open this page on your Android phone and tap the button. Only download ReelRest from this page or <a href="https://github.com/NHHemanth/reelrest/releases/latest">its official release page</a>, where you can also check the file's SHA-256 checksum.</p>
+    </div>
+    <div>
+      <p class="kicker">Install in about two minutes</p>
+      <ol class="howto">
+        <li><h3>Download the file</h3><p>Tap <b>Download ReelRest.apk</b>. If your browser asks, tap <b>Download anyway</b>: it warns about every app file that doesn't come from the Play Store.</p></li>
+        <li><h3>Open it</h3><p>Tap the finished download in the notification, or open <b>Files › Downloads › ReelRest.apk</b>.</p></li>
+        <li><h3>Allow your browser to install apps</h3><p>The first time, Android shows <b>For your security…</b>. Tap <b>Settings</b>, switch on <b>Allow from this source</b>, then go back.</p></li>
+        <li><h3>Install</h3><p>Tap <b>Install</b>. If Play Protect says the app is from an unknown developer, tap <b>More details › Install anyway</b>. This appears because ReelRest isn't on the Play Store yet.</p></li>
+        <li><h3>Turn on counting</h3><p>Open ReelRest, tap <b>Turn on counting</b>, read the note and tap <b>Agree and continue</b>. In Accessibility, open <b>ReelRest</b> and switch it on.</p></li>
+        <li><h3>If the switch is greyed out (Android 13 and newer)</h3><p>Go to <b>Settings › Apps › ReelRest</b>, tap the <b>⋮</b> menu at the top right, choose <b>Allow restricted settings</b> and confirm with your PIN. Then repeat step 5.</p></li>
+        <li><h3>Pick your daily budget</h3><p>On the <b>Today</b> tab, choose Light, Balanced or Relaxed. Open Instagram Reels or YouTube Shorts and the brain counter appears at the top.</p></li>
+      </ol>
+      <p class="tip" style="margin-top:16px">Updating later: download the new file from this page and install it over the old one. Your counts and settings stay. To remove ReelRest, uninstall it like any other app.</p>
+    </div>
+  </div>
+</section>
+
 <section class="band privacy" id="privacy">
   <div class="wrap">
     <p class="kicker">Privacy</p>
@@ -284,6 +332,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <details><summary>Why does it need accessibility permission?</summary><p>It is the only way for an app to notice that you swiped to the next reel. ReelRest looks for the reel player on screen and counts swipes, nothing more. You can turn it off any time in Settings › Accessibility.</p></details>
       <details><summary>Android says the setting is restricted</summary><p>On Android 13 and newer, apps installed outside the Play Store need one extra step. Open the app's info page, tap the three-dot menu, choose "Allow restricted settings", then turn on ReelRest in Accessibility.</p></details>
       <details><summary>Is the stress score real cortisol?</summary><p>No. Nothing on a phone can measure hormones. The score combines how much of your budget you used and how many reels you watched after 10 pm, two habits linked with more stress and poorer sleep.</p></details>
+      <details><summary>Is it safe to install an APK?</summary><p>Yes, if it comes from this page. Android shows extra warnings for any app installed outside the Play Store. ReelRest has no internet permission, so it cannot send anything anywhere. You can check the download against the SHA-256 checksum on the release page.</p></details>
       <details><summary>Does it work on iPhone?</summary><p>Not yet. ReelRest is for Android 8 and newer.</p></details>
     </div>
   </div>
@@ -296,7 +345,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <p style="margin-top:12px;max-width:36em;color:#cfd6f5">ReelRest is made by one person. If it helps you scroll a little less, you can support it with a coffee.</p>
       <div class="ctas">
         <a class="btn mint" href="https://buymeacoffee.com/YOUR_USERNAME">Buy me a coffee</a>
-        <span class="soon" style="color:#cfd6f5;border-color:#5a649a">Coming soon to Google Play</span>
+        <a class="btn quiet" href="https://github.com/NHHemanth/reelrest/releases/latest/download/ReelRest.apk">Download for Android</a>
       </div>
     </div>
     <div class="face"><img src="mood-focused.webp" alt=""></div>
